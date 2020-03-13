@@ -47,4 +47,4 @@ module.exports = {
 }
 ```
 
-You export an `Object` with the `onCommand` function to detect when a command is executed.  If it returns true, that means that the command belongs to your package.  Otherwise, Brewster continues to check other packages for the executed command.
+You export an `Object` with the `onCommand` function to detect when a command is executed.  If the `onCommand` function returns true, that means that the command belongs to your package.  Otherwise, Brewster continues to check other packages for the executed command.
