@@ -48,3 +48,13 @@ module.exports = {
 ```
 
 You export an `Object` with the `onCommand` function to detect when a command is executed.  If the `onCommand` function returns true, that means that the command belongs to your package.  Otherwise, Brewster continues to check other packages for the executed command.
+
+The first argument is a string that is the name of the sent command.
+The second argument is an array of the sent arguments, for example:
+```
+test hello world
+```
+```js
+console.log(cmd); // 'test'
+console.log(args); // ['hello', 'world']
+```
